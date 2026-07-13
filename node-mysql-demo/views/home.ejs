@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>home</title>
+</head>
+<body>
+    <div style="background-color: aqua;">สวัสดี <%= country %></div>
+    <% actor.forEach(function(ac){ %>
+    <div style="background-color: gold;">ฉันชื่อ <%= ac.name %> ลักษณะ <%= ac.desc %></div>
+    <% }) %>
+</body>
+</html>
